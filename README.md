@@ -1,4 +1,4 @@
-# Deus Ex Setup 2026
+# Deus Ex Setup 2027
 
 An automated installer designed to simplify setting up Deus Ex GOTY.
 
