@@ -11,7 +11,6 @@ Features:
 - Optional controller support
 - Deus Ex Goty Engine fixes
 - DeusEx.ini configuration
-- Portable single-file executable
 - Other Languages Patches
 
 Requirements:
