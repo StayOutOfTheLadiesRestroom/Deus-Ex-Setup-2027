@@ -12,6 +12,7 @@ Features:
 - Deus Ex Goty Engine fixes
 - DeusEx.ini configuration
 - Other Languages Patches
+- Audio Fix
 
 Requirements:
 - Deus Ex GOTY (Steam version recommended)
